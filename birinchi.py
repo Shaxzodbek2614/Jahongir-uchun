@@ -1,0 +1,1 @@
+print("Dasturning boshlanishi")
